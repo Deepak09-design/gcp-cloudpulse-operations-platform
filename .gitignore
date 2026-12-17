@@ -1,0 +1,28 @@
+node_modules/
+dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+terraform/*.tfplan
+*.tfvars
+*.tfplan
+
+# Private keys
+*.pem
+*.key
+*.tfstate
+*.tfstate.*
+**/.terraform/

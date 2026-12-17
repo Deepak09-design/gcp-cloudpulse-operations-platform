@@ -1,0 +1,17 @@
+{
+  "name": "cloudpulse-functions",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && node --check functions/metrics/index.js && node --check functions/incidents/index.js && node --check functions/alerts/index.js && node --check functions/recovery/index.js && node --check functions/settings/index.js && node --check shared/thresholds.js"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^7.11.0",
+    "@google-cloud/pubsub": "^4.10.0",
+    "@google-cloud/functions-framework": "^3.4.2"
+  }
+}
